@@ -1,0 +1,80 @@
+.channels-section {
+    padding: 80px 20px;
+    background: #050505;
+}
+
+.channels-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.group-label {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #D4FC1E;
+    margin-bottom: 20px;
+    opacity: 0.8;
+    text-align: left;
+}
+
+.channels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 15px;
+}
+
+.channel-card {
+    background: #111;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.channel-card:hover {
+    background: #1a1a1a;
+    border-color: #D4FC1E;
+    transform: translateX(5px);
+}
+
+.channel-icon {
+    font-size: 24px;
+    width: 50px;
+    height: 50px;
+    background: rgba(212, 252, 30, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.channel-info h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 600;
+}
+
+.channel-info span {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* Адаптация для телефонов */
+@media (max-width: 600px) {
+    .channels-grid {
+        grid-template-columns: 1fr; /* На телефоне в один столбик */
+    }
+    
+    .channel-card {
+        padding: 15px;
+    }
+}

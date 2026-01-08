@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Фикс для iOS Safari */
+body.modal-open {
+    position: fixed;
+    width: 100%;
+}
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    background-color: #000;
+    color: #fff;
+        scrollbar-gutter: stable;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+::selection {
+  background-color: #D4FC1E; /* Цвет фона выделения */
+  color: #000; /* Цвет текста при выделении */
+}
